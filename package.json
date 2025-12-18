@@ -1,0 +1,14 @@
+{
+  "name": "node-error-handling-patterns",
+  "version": "1.0.0",
+  "author": "Vivek Malik",
+  "description": "Node.js API patterns demonstrating centralized error handling and operational vs programmer errors",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
